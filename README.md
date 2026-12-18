@@ -12,7 +12,7 @@
 
 ## 英文摘要
 
-This article traces the shift from generative AI to AI agents and argues that discussion has focused on capability and efficiency while neglecting cognitive reliability, behavioural consistency, authority boundaries and accountability. It contends that execution capability is not the same as genuine understanding, and that more agents do not mean more oversight. It closes with seven governance dimensions and one central principle: autonomy must be bounded by reliability and risk.
+This article traces the shift from generative AI to AI agents. It observes that public discussion has concentrated on efficiency and capability, while cognitive reliability, behavioural consistency, authority boundaries and accountability have been comparatively neglected. The article contends that the ability to execute a task is not the same as genuinely understanding it, and that adding agents does not add oversight. It closes with seven governance dimensions — identity, cognitive judgement, behavioural principles, authority boundaries, checks and balances, accountability, and stop-and-recover — under one central principle: autonomy must be bounded by reliability and risk.
 
 ## 引用
 
